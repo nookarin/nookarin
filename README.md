@@ -18,8 +18,8 @@ Open to junior full-stack roles.
 | --- | --- | --- |
 | **[Portask](https://github.com/nookarin/Portask)** | B2B client portal for creative agencies. Public progress reportable by link, CI/CD. | React, Vite, Tailwind, Express, TypeScript, Prisma, PostgreSQL, Docker, nginx, GitHub Actions |
 | **[Waystation](https://github.com/nookarin/waystation)** | Self-hosted mesh VPN control plane and file lockers. | Go, React, TypeScript, Vite, Docker |
-| **[WSL Desk Manager](https://github.com/nookarin/WSL-Desk-Manager)** | Windows app that brings up a full desktop environment for your WSL distros in as few clicks as possible. | C#, Shell, JavaScript, CSS, PowerShell, Inno Setup |
-| **[Desuko](https://github.com/nookarin/desuko)** | Desktop app with installers and an auto-update feed. | TypeScript, Svelte, JavaScript |
+| **[WSL Desk Manager](https://github.com/nookarin/WSL-Desk-Manager)** | Windows app that brings up a full desktop environment for your WSL distros in as few clicks. | C#, Shell, JavaScript, CSS, PowerShell, Inno Setup |
+| **[Desuko](https://github.com/nookarin/desuko)** | Personalize your windows' look with widgets. | TypeScript, Svelte, JavaScript |
 
 ## Toolbox
 
