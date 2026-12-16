@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://nook-portfolio-six.vercel.app"><img src="https://img.shields.io/badge/Portfolio-nook--portfolio-e07ab5?style=flat-square&logo=vercel&logoColor=white&labelColor=1a1220" alt="Portfolio" /></a>
-  <a href="https://nook-portfolio-six.vercel.app/nookarin-cv.pdf"><img src="https://img.shields.io/badge/CV-download-a98bd6?style=flat-square&labelColor=1a1220" alt="Download CV" /></a>
-  <a href="mailto:arin.nky@outlook.com"><img src="https://img.shields.io/badge/Email-say%20hi-8f8395?style=flat-square&labelColor=1a1220" alt="Email" /></a>
+  <a href="https://nookarin.dev/portfolio"><img src="https://img.shields.io/badge/Portfolio-nook--portfolio-e07ab5?style=flat-square&logo=vercel&logoColor=white&labelColor=1a1220" alt="Portfolio" /></a>
+  <a href="https://nookarin.dev/portfolio/nookarin-cv.pdf"><img src="https://img.shields.io/badge/CV-download-a98bd6?style=flat-square&labelColor=1a1220" alt="Download CV" /></a>
+  <a href="mailto:contact@nookarin.dev"><img src="https://img.shields.io/badge/Email-say%20hi-8f8395?style=flat-square&labelColor=1a1220" alt="Email" /></a>
 </p>
 
 ## An aspiring developer.
@@ -17,6 +17,9 @@ Open to junior full-stack roles.
 | Project | What it is | Built with |
 | --- | --- | --- |
 | **[Portask](https://github.com/nookarin/Portask)** | B2B client portal for creative agencies. Public progress reportable by link, CI/CD. | React, Vite, Tailwind, Express, TypeScript, Prisma, PostgreSQL, Docker, nginx, GitHub Actions |
+| **[Waystation](https://github.com/nookarin/waystation)** | Self-hosted mesh VPN control plane and file lockers. | Go, React, TypeScript, Vite, Docker |
+| **[WSL Desk Manager](https://github.com/nookarin/WSL-Desk-Manager)** | Windows app that brings up a full desktop environment for your WSL distros in as few clicks as possible. | C#, Shell, JavaScript, CSS, PowerShell, Inno Setup |
+| **[Desuko](https://github.com/nookarin/desuko)** | Desktop app with installers and an auto-update feed. | TypeScript, Svelte, JavaScript |
 
 ## Toolbox
 
